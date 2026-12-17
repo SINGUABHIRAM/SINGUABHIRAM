@@ -47,8 +47,15 @@ Welcome to my GitHub profile! I'm a Computer Science Engineering student passion
 ## 📊 GitHub Statistics
 
 \<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=SINGUABHIRAM&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=SINGUABHIRAM\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SINGUABHIRAM&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SINGUABHIRAM\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SINGUABHIRAM&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SINGUABHIRAM&layout=compact&theme=tokyonight&hide_border=true)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=SINGUABHIRAM&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SINGUABHIRAM&theme=tokyo-night&hide_border=true)](https://github.com/SINGUABHIRAM)
 \</p>
 
 ---
